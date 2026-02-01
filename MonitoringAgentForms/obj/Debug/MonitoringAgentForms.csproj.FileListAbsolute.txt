@@ -1,0 +1,13 @@
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\bin\Debug\MonitoringAgentForms.exe.config
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\bin\Debug\MonitoringAgentForms.exe
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\bin\Debug\MonitoringAgentForms.pdb
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.Form1.resources
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.Properties.Resources.resources
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.csproj.GenerateResource.cache
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.exe
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\MonitoringAgentForms.pdb
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\source\repos\MonitoringAgent\MonitoringAgentForms\obj\Debug\Monitori.3BE9C7D2.Up2Date
